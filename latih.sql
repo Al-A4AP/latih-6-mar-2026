@@ -1,4 +1,4 @@
-
+--  Menggunakan https://supabase.com  => project =>SQL Editor => querry
 --  1. Tabel authors    :
 
 CREATE TABLE authors (
